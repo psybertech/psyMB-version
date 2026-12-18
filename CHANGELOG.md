@@ -3,6 +3,7 @@
 ## 1.66 - Dec 18, 2026
 - Next Up: the time can now be set up to 600 seconds (10 minutes) for shows with long credits.
 - Next Up popup: one press of Left or Right changes the time by 1 second. Holding past 60 seconds jumps 10 seconds at a time.
+- The zip now includes the optional sleep timer app (psySleepTimer_0.4.apk) for LG TVs only. It turns the TV off at set times with a warning first. Tested on an LG OLED B2 (2022, webOS) with Network IP Control turned on. Newer LG webOS models with that setting may work. Other brands and older LG TVs do not. See the guide, section 15.
 
 ## 1.64 - Dec 18, 2026
 - Sidebar: it opens on the top icon, and Up or Down (also when held) always move to the next icon shown, never jumping to your avatar.
