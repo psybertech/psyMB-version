@@ -8,7 +8,8 @@ You stay signed in.
 ## 1.67 - Dec 18, 2026
 - Updates inside the app: select the blue new version notice, then press Select on the What's new window to download and install. The first time, allow installs from psyMB when Android asks.
 - The files now keep the same name for every version (psyMB_firetv.apk and psyMB_androidtv.apk) and can be downloaded straight to the TV from the web address in the guide.
-- Install this version by hand once. After that, updates start from the notice.
+- 1.67 is the first version with in-app updates. Install it by hand once. After that, updates start from the notice.
+- Before installing over an older copy, use Export all settings (psybertech's stuff > Settings backup). Import all settings brings your layout back if the starting settings replace it.
 
 ## 1.66 - Dec 18, 2026
 - Next Up: the time can now be set up to 600 seconds (10 minutes) for shows with long credits.
