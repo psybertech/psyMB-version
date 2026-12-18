@@ -1,5 +1,24 @@
 # psyMB change list
 
+## 1.66 - Dec 18, 2026
+- Next Up: the time can now be set up to 600 seconds (10 minutes) for shows with long credits.
+- Next Up popup: one press of Left or Right changes the time by 1 second. Holding past 60 seconds jumps 10 seconds at a time.
+
+## 1.64 - Dec 18, 2026
+- Sidebar: it opens on the top icon, and Up or Down (also when held) always move to the next icon shown, never jumping to your avatar.
+- Home banner menu: Get a new set of titles and Shuffle current titles, plus Muted and Sound on.
+- Sleep timer app (separate file, LG TVs only): new look, days can be reordered, times are sorted, new icon. See the guide, section 15.
+
+## 1.63 - Dec 18, 2026
+- Home banner: hold select or press Menu for Get a new set of titles, Shuffle current titles, Muted and Sound on. Banner trailers now start muted.
+- Power button in the sidebar: turns an LG TV off over the network. Optional "Open sleep timer" in its menu. See the guide.
+- New optional sleep timer app for LG TVs is in the zip (guide section 15).
+- Sidebar: Up and Down follow the order shown.
+- Continue Watching and Next Up: the end of the previous card stays visible.
+- Player: air date next to the episode details and in the details card.
+- Per show player choice (Media3 or mpv) in the show's More menu.
+- Settings backup includes per show choices.
+
 ## 1.58 - Dec 12, 2026
 First official friends release.
 - New version notice in Settings. Select it to see what is new.
