@@ -1,9 +1,19 @@
 # psyMB change list
 
+## How to update
+Press Select on this window to download and install the newest psyMB.
+The first time, Android asks who may install apps: choose psyMB (turn on Allow from this source), press Back, then press Select again.
+You stay signed in.
+
+## 1.67 - Dec 18, 2026
+- Updates inside the app: select the blue new version notice, then press Select on the What's new window to download and install. The first time, allow installs from psyMB when Android asks.
+- The files now keep the same name for every version (psyMB_firetv.apk and psyMB_androidtv.apk) and can be downloaded straight to the TV from the web address in the guide.
+- Install this version by hand once. After that, updates start from the notice.
+
 ## 1.66 - Dec 18, 2026
 - Next Up: the time can now be set up to 600 seconds (10 minutes) for shows with long credits.
 - Next Up popup: one press of Left or Right changes the time by 1 second. Holding past 60 seconds jumps 10 seconds at a time.
-- The zip now includes the optional sleep timer app (psySleepTimer_0.4.apk) for LG TVs only. It turns the TV off at set times with a warning first. Tested on an LG OLED B2 (2022, webOS) with Network IP Control turned on. Newer LG webOS models with that setting may work. Other brands and older LG TVs do not. See the guide, section 15.
+- The zip now includes the optional sleep timer app (psySleepTimer.apk) for LG TVs only. It turns the TV off at set times with a warning first. Tested on an LG OLED B2 (2022, webOS) with Network IP Control turned on. Newer LG webOS models with that setting may work. Other brands and older LG TVs do not. See the guide, section 15.
 
 ## 1.64 - Dec 18, 2026
 - Sidebar: it opens on the top icon, and Up or Down (also when held) always move to the next icon shown, never jumping to your avatar.
